@@ -95,15 +95,18 @@ $env:TTS_LF_PYTHON = '<Python310+>\python.exe'
 - Model weights, virtual environments and the LingoFuse native DLLs are not stored in Git.
 
 
-## Lazarus GUI demos (5)
+## Lazarus GUI demos (8, distinct showcase themes)
 
-Besides the CLI self-test, this repository ships five Lazarus + FPC (LCL) native Windows GUI demos, all using the same LingoFuse `ipc:tts` protocol:
+Besides the CLI self-test, this repository ships eight Lazarus + FPC (LCL) native Windows GUI demos under the **Chatterbox Radio** theme, all using the same LingoFuse `TTS` / `ipc:tts` endpoint:
 
-- `_1615_ZTTS_Chatterbox_Studio` (Speaker Studio): Single-sentence voice workbench: type text, choose a voice, drag the speed slider, then synthesize, play the WAV, or open the output folder.
-- `_1616_ZTTS_Chatterbox_Presets` (Preset Generator): Six built-in dubbing scenes (Product Launch, Tech News, Bedtime Story, Short Video Hook, Customer Greeting, Teaching Snippet); switching a scene fills editable copy and generates in one click.
-- `_1617_ZTTS_Chatterbox_Batch` (Batch Reader): Multi-line batch synthesis: each line becomes its own WAV; queue and log update live on the right.
-- `_1618_ZTTS_Chatterbox_Voices` (Voice Preview Room): Lists all voices exposed by the engine (default marked) and previews each voice with details.
-- `_1619_ZTTS_Chatterbox_Diag` (Service Diagnostics): Eight end-to-end checks against the repository LingoFuse service (service_ready, client_connect, ping, tts_info, engine_present, list_voices, synth_roundtrip, engine_ready).
+- `_1615_ZTTS_Chatterbox_Studio` (Radio Desk / 电台创作台): Single-sentence voice workbench
+- `_1616_ZTTS_Chatterbox_Presets` (Show Cards / 电台栏目卡): Scene preset deck
+- `_1617_ZTTS_Chatterbox_Batch` (Playlist Queue / 播单生产队列): Batch reading queue
+- `_1618_ZTTS_Chatterbox_Voices` (Host Audition / 主播试音间): Voice audition room
+- `_1619_ZTTS_Chatterbox_Diag` (Transmitter Health / 发射塔健康台): Engine health station
+- `_1649_ZTTS_Chatterbox_Duel` (Host Duel / 主播对决台): A/B voice duel
+- `_1650_ZTTS_Chatterbox_PhrasePad` (Radio Soundboard / 电台音效板): Phrase palette
+- `_1651_ZTTS_Chatterbox_ScriptMaker` (Radio Copy Desk / 电台稿工坊): Script builder
 
 Every form is a real `.lfm` design file paired with `.pas` event/business code (no batch creation of standard controls in code), body text >= 12pt, and purpose plus click path are printed at the top of each window. Each program supports `--auto` and `--shot`. See `demos/pascal/README.md` for click paths, run/build commands and `demos/pascal/LEDGER.md` for the id ledger.
 

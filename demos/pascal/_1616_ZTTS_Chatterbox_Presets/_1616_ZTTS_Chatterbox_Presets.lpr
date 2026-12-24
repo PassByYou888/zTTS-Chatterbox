@@ -1,5 +1,5 @@
 program _1616_ZTTS_Chatterbox_Presets;
-{ _1616_ZTTS_Chatterbox_Presets - zTTS-Chatterbox Preset Generator (Lazarus + FPC + LCL).
+{ _1616_ZTTS_Chatterbox_Presets - zTTS-Chatterbox Presets (Lazarus + FPC + LCL).
   UI is defined in the paired .lfm design file; this program only boots it.
   Command line: --auto  --endpoint=ipc:tts  --shot=<png path> }
 {$mode objfpc}{$H+}
@@ -17,7 +17,7 @@ begin
   RequireDerivedFormResource := True;
   Application.Scaled := True;
   Application.Initialize;
-  Application.Title := 'zTTS-Chatterbox Preset Generator';
+  Application.Title := 'Chatterbox Radio - Show Cards';
   Application.CreateForm(TZTTSPresetsForm, ZTTSPresetsForm);
   Application.Run;
   ExitCode := GDemoExitCode;

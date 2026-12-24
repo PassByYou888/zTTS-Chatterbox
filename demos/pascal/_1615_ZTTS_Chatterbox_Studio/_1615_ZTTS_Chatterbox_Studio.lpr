@@ -1,5 +1,5 @@
 program _1615_ZTTS_Chatterbox_Studio;
-{ _1615_ZTTS_Chatterbox_Studio - zTTS-Chatterbox Voice Studio (Lazarus + FPC + LCL).
+{ _1615_ZTTS_Chatterbox_Studio - zTTS-Chatterbox Studio (Lazarus + FPC + LCL).
   UI is defined in the paired .lfm design file; this program only boots it.
   Command line: --auto  --endpoint=ipc:tts  --shot=<png path> }
 {$mode objfpc}{$H+}
@@ -17,7 +17,7 @@ begin
   RequireDerivedFormResource := True;
   Application.Scaled := True;
   Application.Initialize;
-  Application.Title := 'zTTS-Chatterbox Voice Studio';
+  Application.Title := 'Chatterbox Radio - Radio Desk';
   Application.CreateForm(TZTTSStudioForm, ZTTSStudioForm);
   Application.Run;
   ExitCode := GDemoExitCode;

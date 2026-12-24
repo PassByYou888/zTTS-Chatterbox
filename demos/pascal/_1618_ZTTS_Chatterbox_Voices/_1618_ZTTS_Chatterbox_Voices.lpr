@@ -1,5 +1,5 @@
 program _1618_ZTTS_Chatterbox_Voices;
-{ _1618_ZTTS_Chatterbox_Voices - zTTS-Chatterbox Voice Preview (Lazarus + FPC + LCL).
+{ _1618_ZTTS_Chatterbox_Voices - zTTS-Chatterbox Voices (Lazarus + FPC + LCL).
   UI is defined in the paired .lfm design file; this program only boots it.
   Command line: --auto  --endpoint=ipc:tts  --shot=<png path> }
 {$mode objfpc}{$H+}
@@ -17,7 +17,7 @@ begin
   RequireDerivedFormResource := True;
   Application.Scaled := True;
   Application.Initialize;
-  Application.Title := 'zTTS-Chatterbox Voice Preview';
+  Application.Title := 'Chatterbox Radio - Host Audition';
   Application.CreateForm(TZTTSVoicesForm, ZTTSVoicesForm);
   Application.Run;
   ExitCode := GDemoExitCode;
