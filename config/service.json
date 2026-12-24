@@ -1,0 +1,75 @@
+{
+  "app": "TTS",
+  "endpoint": "ipc:tts",
+  "data_root": "",
+  "out_dir": "${TTS_LAB_ROOT}/out",
+  "log_dir": "${TTS_LAB_ROOT}/logs",
+  "default_engine": "chatterbox",
+  "max_text_chars": 2000,
+  "worker_start_timeout_s": 240,
+  "worker_call_timeout_s": 300,
+  "engines": {
+    "chatterbox": {
+      "title": "Chatterbox Multilingual (Resemble AI, Llama backbone)",
+      "upstream": "https://github.com/resemble-ai/chatterbox",
+      "license": "MIT",
+      "adapter": "chatterbox",
+      "enabled": true,
+      "python": "${TTS_LAB_ROOT}/envs/chatterbox/Scripts/python.exe",
+      "model_dir": "${TTS_LAB_ROOT}/models/chatterbox",
+      "required_files": [
+        "t3_mtl23ls_v3.safetensors",
+        "s3gen_v3.safetensors"
+      ],
+      "languages": [
+        "zh",
+        "en",
+        "ja",
+        "ko",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "ru",
+        "ar",
+        "hi",
+        "tr",
+        "nl",
+        "pl",
+        "sv",
+        "da",
+        "fi",
+        "no",
+        "el",
+        "he",
+        "ms",
+        "vi",
+        "th",
+        "id"
+      ],
+      "notes": "Standalone deployment passed service selftest and LingoFuse integration test (2026-12-22)",
+      "repo_dir": "${TTS_LAB_ROOT}/repos/chatterbox",
+      "default_voice": "zh",
+      "device": "cuda",
+      "voices": [
+        {
+          "id": "zh",
+          "name": "Chinese"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        }
+      ]
+    }
+  }
+}
