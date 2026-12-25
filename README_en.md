@@ -99,14 +99,14 @@ $env:TTS_LF_PYTHON = '<Python310+>\python.exe'
 
 Besides the CLI self-test, this repository ships eight Lazarus + FPC (LCL) native Windows GUI demos under the **Chatterbox Radio** theme, all using the same LingoFuse `TTS` / `ipc:tts` endpoint:
 
-- `_1615_ZTTS_Chatterbox_Studio` (Radio Desk / 电台创作台): Single-sentence voice workbench
-- `_1616_ZTTS_Chatterbox_Presets` (Show Cards / 电台栏目卡): Scene preset deck
-- `_1617_ZTTS_Chatterbox_Batch` (Playlist Queue / 播单生产队列): Batch reading queue
-- `_1618_ZTTS_Chatterbox_Voices` (Host Audition / 主播试音间): Voice audition room
-- `_1619_ZTTS_Chatterbox_Diag` (Transmitter Health / 发射塔健康台): Engine health station
-- `_1649_ZTTS_Chatterbox_Duel` (Host Duel / 主播对决台): A/B voice duel
-- `_1650_ZTTS_Chatterbox_PhrasePad` (Radio Soundboard / 电台音效板): Phrase palette
-- `_1651_ZTTS_Chatterbox_ScriptMaker` (Radio Copy Desk / 电台稿工坊): Script builder
+- `_1615_ZTTS_Chatterbox_Studio` (Radio Desk): Single-sentence voice workbench
+- `_1616_ZTTS_Chatterbox_Presets` (Show Cards): Scene preset deck
+- `_1617_ZTTS_Chatterbox_Batch` (Playlist Queue): Batch reading queue
+- `_1618_ZTTS_Chatterbox_Voices` (Host Audition): Voice audition room
+- `_1619_ZTTS_Chatterbox_Diag` (Transmitter Health): Engine health station
+- `_1649_ZTTS_Chatterbox_Duel` (Host Duel): A/B voice duel
+- `_1650_ZTTS_Chatterbox_PhrasePad` (Radio Soundboard): Phrase palette
+- `_1651_ZTTS_Chatterbox_ScriptMaker` (Radio Copy Desk): Script builder
 
 Every form is a real `.lfm` design file paired with `.pas` event/business code (no batch creation of standard controls in code), body text >= 12pt, and purpose plus click path are printed at the top of each window. Each program supports `--auto` and `--shot`. See `demos/pascal/README.md` for click paths, run/build commands and `demos/pascal/LEDGER.md` for the id ledger.
 
